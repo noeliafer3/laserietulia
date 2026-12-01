@@ -1,0 +1,504 @@
+/*#region RESET MEYER*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/*#endregion*/
+
+
+/*#region ESTILOS*/
+
+/*#region GENERALES*/
+:root{
+    --color-negro: black;
+    --color-blanco: #ffffff;
+    --color-azul: #009EE0;
+    --color-boton-seleccionado: #336BAD;
+}
+
+/* El padding y el borde cuentan dentro del width */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+/* Ninguna imagen se sale de su contenedor */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+strong{
+    font-weight: 500;
+}
+/*#endregion GENERALES*/
+
+
+/*#region TIPOGRAFIA*/
+h1{
+    font-weight: 400;
+    font-size: 3.125rem; /* 50px */
+}
+
+h2{
+    font-weight: 300;
+    font-size: 3rem; /* 48px */
+}
+
+h3{
+    font-weight: 500;
+    font-size: 1.25rem;
+}
+
+p{
+    font-size: 1.125rem; /* 18px */
+    line-height: 1.7;
+}
+
+.azul{
+    color: var(--color-azul);
+}
+/*#endregion TIPOGRAFIA*/
+
+
+/*#region BOTONES*/
+.button1,
+.button2{
+    border: 2px solid var(--color-azul);
+    border-radius: 5px;
+    padding: 10px;
+    min-width: 132px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.button1{
+    color: var(--color-azul);
+    background-color: var(--color-blanco);
+}
+
+.button2{
+    color: var(--color-blanco);
+    background-color: var(--color-azul);
+}
+
+.button1:hover,
+.button2:hover,
+.button2.activo{
+    color: var(--color-blanco);
+    background-color: var(--color-boton-seleccionado);
+    border-color: var(--color-boton-seleccionado);
+}
+/*#endregion BOTONES*/
+
+
+/*#region HEADER*/
+header{
+    display: flex;
+    flex-direction: column;
+}
+
+.logo{
+    width: 452px;
+    max-width: 80%;
+    margin: 35px;
+}
+
+.cabecera{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.foto-cabecera{
+    width: 50%;
+}
+
+.bloque{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 20px;
+    gap: 20px;
+}
+/*#endregion HEADER*/
+
+
+/*#region FORMULARIOS*/
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 540px;
+}
+
+.campos{
+    display: flex;
+    gap: 10px;
+}
+
+input[type="email"]{
+    flex: 1;
+    height: 36px;
+    border: none;
+    border-bottom: 1px solid var(--color-negro);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.formulario p{
+    font-size: 1rem;
+}
+
+.mensaje.error{
+    color: red;
+}
+
+.mensaje.ok{
+    color: green;
+}
+/*#endregion FORMULARIOS*/
+
+
+/*#region MAIN*/
+section{
+    padding: 40px 20px;
+}
+
+h2.activitats{
+    text-align: center;
+    padding: 23px;
+}
+
+.containericonos{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.tarjetita{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 255px;
+    gap: 30px;
+    text-align: center;
+}
+
+.icono{
+    width: 90px;
+}
+
+/* Convidats */
+.convidats{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 16px;
+    padding: 30px;
+}
+
+.convidats p{
+    max-width: 600px;
+    text-align: center;
+}
+
+#artistes{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tarjetas que se crean desde el JSON */
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid var(--color-azul);
+    width: 350px;
+    max-width: 100%;
+    padding-bottom: 20px;
+}
+
+.tarjeta h3,
+.tarjeta p,
+.tarjeta button{
+    margin: 0 20px;
+}
+
+.tarjeta p{
+    flex: 1;
+    font-size: 1rem;
+}
+
+.button-modal{
+    align-self: flex-start;
+    border: none;
+    background: none;
+    color: var(--color-azul);
+    text-decoration: underline;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Series */
+.series{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.seriestexts{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filtersort{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.grid{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.grid-item{
+    width: 260px;
+}
+
+/* Informacio */
+.informacio{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.informacio .formulario{
+    width: 100%;
+}
+
+/* Espais */
+.espais{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.mapa{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.mapa iframe{
+    width: 636px;
+    max-width: 100%;
+    height: 278px;
+    border: 0;
+}
+
+.direcciones{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+/*#endregion MAIN*/
+
+
+/*#region FOOTER*/
+footer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.h2patros{
+    text-align: center;
+    border-bottom: 1px solid var(--color-negro);
+    width: 800px;
+    max-width: 100%;
+    padding: 10px;
+}
+
+.patros{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.fila1,
+.fila2,
+.fila3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* Alto y ancho maximos para que todos los logos pesen parecido */
+.patros img{
+    max-width: 130px;
+    max-height: 50px;
+}
+
+.fila1 img{
+    max-height: 80px;
+}
+/*#endregion FOOTER*/
+
+
+/*#region MODAL*/
+#modal{
+    width: 600px;
+    max-width: 90%;
+    margin: auto;
+    padding: 20px;
+    border: none;
+    border-top: 6px solid var(--color-azul);
+}
+
+#modal::backdrop{
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#modal h3{
+    font-size: 1.75rem;
+    margin: 15px 0;
+}
+
+#modal p{
+    font-size: 1rem;
+}
+
+.cerrar{
+    display: block;
+    margin-left: auto;
+    margin-bottom: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.cerrar img{
+    width: 16px;
+}
+/*#endregion MODAL*/
+
+/*#endregion ESTILOS*/
+
+
+/*#region MOVIL*/
+@media (max-width: 768px){
+    h1{
+        font-size: 2rem;
+    }
+
+    h2{
+        font-size: 1.875rem;
+    }
+
+    p{
+        font-size: 1rem;
+    }
+
+    .logo{
+        margin: 20px;
+    }
+
+    /* Todo en una columna */
+    .cabecera,
+    .mapa{
+        flex-direction: column;
+    }
+
+    .foto-cabecera,
+    .bloque{
+        width: 100%;
+    }
+
+    .campos{
+        flex-direction: column;
+    }
+
+    .tarjetita{
+        width: 40%;
+    }
+
+    .icono{
+        width: 60px;
+    }
+
+    .filtersort{
+        gap: 10px;
+    }
+
+    /* Dos posters por fila */
+    .grid-item{
+        width: 48%;
+    }
+
+    .mapa iframe{
+        width: 100%;
+    }
+}
+/*#endregion MOVIL*/

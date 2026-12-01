@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Serietúlia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="css/estils.css" rel="stylesheet">
+    <script src="js/app.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="assets/img/00_logo/logo-la-serietulia.svg" alt="Logotip La Serietúlia">
+        <div class="cabecera">
+            <img class="foto-cabecera" src="assets/img/foto-cabecera.webp"
+                 srcset="assets/img/foto-cabecera.webp, assets/img/foto-cabecera-2x.webp 2x"
+                 alt="Televisor antic amb una imatge en blanc i negre">
+            <div class="bloque">
+                <h1>Maníacs de les sèries? <span class="azul">Teniu una cita ineludible.</span></h1>
+                <p>Els pròxims 18 i 19 de novembre tens una cita que no pots deixar perdre. Passa't a compartir la teva passió pel setè art "de sofà" amb uns convidats excepcionals.</p>
+
+                <form class="formulario">
+                    <div class="campos">
+                        <input type="email" name="email" placeholder="El teu correu electrònic" aria-label="Correu electrònic">
+                        <button class="button1" type="submit">Alta Newsletter</button>
+                    </div>
+                    <p><input id="check1" type="checkbox" name="check"> <label for="check1">He llegit i accepto la <a href="#">política de privacitat</a></label></p>
+                    <p class="mensaje"></p>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="activitats">Activitats dins del festival</h2>
+            <div class="containericonos">
+                <div class="tarjetita">
+                    <img class="icono" src="assets/icons/coffee-solid.svg" alt="">
+                    <h3>Taules rodones</h3>
+                </div>
+                <div class="tarjetita">
+                    <img class="icono" src="assets/icons/video-solid.svg" alt="">
+                    <h3>Projecció de sèries</h3>
+                </div>
+                <div class="tarjetita">
+                    <img class="icono" src="assets/icons/comments-solid.svg" alt="">
+                    <h3>Debats amb els convidats</h3>
+                </div>
+                <div class="tarjetita">
+                    <img class="icono" src="assets/icons/address-card-solid.svg" alt="">
+                    <h3>La Serietúlia Pro</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="json">
+            <div class="convidats">
+                <h2>Convidats de luxe</h2>
+                <p>Actors, actrius i guionistes convidats a les xerrades i debats en el visionament de capítols emblemàtics que es durà a terme a la Filmoteca.</p>
+            </div>
+            <!-- Las tarjetas se crean con JS desde json/invitados.json -->
+            <div id="artistes"></div>
+        </section>
+
+        <section class="series">
+            <div class="seriestexts">
+                <h2>Les millors sèries</h2>
+                <p>Troba les sèries que projectarem al festival a la teva plataforma.</p>
+            </div>
+
+            <div class="filtersort">
+                <button class="button2 activo" data-filter="totes">Totes</button>
+                <button class="button2" data-filter="hbomax">HBO Max</button>
+                <button class="button2" data-filter="netflix">Netflix</button>
+                <button class="button2" data-filter="filmin">Filmin</button>
+                <button class="button2" data-filter="prime">Prime</button>
+                <button class="button2" data-filter="disney">Disney+</button>
+            </div>
+
+            <!-- Miniatura en el img, póster grande en el enlace -->
+            <div class="grid">
+                <div class="grid-item totes netflix">
+                    <a href="assets/img/04_series-proyectadas/series/the-office.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/the-office.webp" alt="Pòster de The Office"></a>
+                </div>
+                <div class="grid-item totes netflix">
+                    <a href="assets/img/04_series-proyectadas/series/luther.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/luther.webp" alt="Pòster de Luther"></a>
+                </div>
+                <div class="grid-item totes hbomax">
+                    <a href="assets/img/04_series-proyectadas/series/killing-eve.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/killing-eve.webp" alt="Pòster de Killing Eve"></a>
+                </div>
+                <div class="grid-item totes filmin prime">
+                    <a href="assets/img/04_series-proyectadas/series/halt-and-catch-fire.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/halt-and-catch-fire.webp" alt="Pòster de Halt and Catch Fire"></a>
+                </div>
+                <div class="grid-item totes hbomax">
+                    <a href="assets/img/04_series-proyectadas/series/girls.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/girls.webp" alt="Pòster de Girls"></a>
+                </div>
+                <div class="grid-item totes prime">
+                    <a href="assets/img/04_series-proyectadas/series/fleabag.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/fleabag.webp" alt="Pòster de Fleabag"></a>
+                </div>
+                <div class="grid-item totes prime">
+                    <a href="assets/img/04_series-proyectadas/series/firefly.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/firefly.webp" alt="Pòster de Firefly"></a>
+                </div>
+                <div class="grid-item totes disney">
+                    <a href="assets/img/04_series-proyectadas/series/castle.webp" target="_blank"><img src="assets/img/04_series-proyectadas/miniatures/castle.webp" alt="Pòster de Castle"></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="informacio">
+            <h2>Vols rebre informació?</h2>
+            <form class="formulario">
+                <div class="campos">
+                    <input type="email" name="email" placeholder="El teu correu electrònic" aria-label="Correu electrònic">
+                    <button class="button2" type="submit">Alta Newsletter</button>
+                </div>
+                <p><input id="check2" type="checkbox" name="check"> <label for="check2">He llegit i accepto la <a href="#">política de privacitat</a></label></p>
+                <p class="mensaje"></p>
+            </form>
+        </section>
+
+        <section class="espais">
+            <h2>Espais i dates</h2>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1496.8945719182109!2d2.1697895214951464!3d41.37866564140988!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a258e24deebd%3A0xf37164beee245bad!2sLa%20Monroe!5e0!3m2!1ses!2ses!4v1686296996728!5m2!1ses!2ses" title="Mapa de la Filmoteca de Catalunya" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <div class="direcciones">
+                    <h3>18 i 19 de novembre</h3>
+                    <p><strong>Filmoteca de Catalunya</strong><br>Plaça Salvador Seguí, 1-9<br>08001 Barcelona</p>
+                    <p><strong>Restaurant «La Monroe»</strong><br>Plaça Salvador Seguí<br>08001 Barcelona</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2 class="h2patros">Patrocinadors i col·laboradors</h2>
+        <div class="patros">
+            <div class="fila1">
+                <img src="assets/img/01_patrocinadores/logo-damm-recorte.png" alt="Logo Estrella Damm">
+                <img src="assets/img/01_patrocinadores/vichy-recorte.png" alt="Logo Vichy Catalan">
+            </div>
+            <div class="fila2">
+                <img src="assets/img/02_colaboradores/logo-hbo.png" alt="Logo HBO">
+                <img src="assets/img/02_colaboradores/logo-netflix.png" alt="Logo Netflix">
+                <img src="assets/img/02_colaboradores/rtve-footer.png" alt="Logo RTVE">
+                <img src="assets/img/02_colaboradores/logo-icat-fm.png" alt="Logo iCat fm">
+                <img src="assets/img/02_colaboradores/bn-ajuntament.png" alt="Logo Ajuntament de Barcelona">
+            </div>
+            <div class="fila3">
+                <img src="assets/img/02_colaboradores/time-out.png" alt="Logo Time Out Barcelona">
+                <img src="assets/img/02_colaboradores/logo-beteve.png" alt="Logo Betevé">
+                <img src="assets/img/02_colaboradores/cff-logo-negre.png" alt="Logo Catalunya Film Festivals">
+                <img src="assets/img/02_colaboradores/escac-claim-white.png" alt="Logo ESCAC">
+                <img src="assets/img/02_colaboradores/cccb.png" alt="Logo CCCB">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Ventana modal de biografías -->
+    <dialog id="modal">
+        <button class="cerrar" type="button"><img src="assets/icons/times-solid.svg" alt="Tancar"></button>
+        <img id="modal-img" src="" alt="">
+        <h3 id="modal-nom"></h3>
+        <p id="modal-bio"></p>
+    </dialog>
+</body>
+</html>
